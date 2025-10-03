@@ -1,0 +1,18 @@
+# Conventional Commit template
+# Allowed types: feat, fix, chore, docs, test, refactor, perf, build, ci, style, revert
+# Keep subject ≤ 72 chars, present tense, no emojis.
+
+<type>(<optional-scope>): <short summary>
+
+# Body (optional)
+# - Explain the "why" and notable decisions.
+# - Mention constraints, trade-offs, or alternatives you rejected.
+# - Wrap at ~72 chars per line.
+
+# BREAKING CHANGE (optional)
+# BREAKING CHANGE: <what changed and migration notes>
+
+# Footer (optional)
+# Issue refs, co-authors, etc.
+# Closes: #123
+# Co-authored-by: Binyam Welday <hi@biny.dev>
